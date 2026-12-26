@@ -24,7 +24,7 @@ La revue avant signature aide à lire un document ; elle ne remplace pas l’av
 
 ## Données
 
-Ce plug-in ne contient que des instructions. Il ne collecte aucune donnée et n’appelle aucun service.
+Ce plug-in ne contient que des instructions. Il ne collecte aucune donnée et n’appelle aucun service. Le détail : [Confidentialité (Privacy)](PRIVACY.md).
 
 ## Documentation et assistance
 
