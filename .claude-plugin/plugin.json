@@ -1,0 +1,20 @@
+{
+  "name": "equipe-ia-independant",
+  "displayName": "L’équipe IA de l’indépendant",
+  "version": "1.0.0",
+  "description": "Trois compétences en français pour qui travaille seul : le point du matin, la relance des factures échues et la revue d’un contrat avant signature. Claude prépare et montre ; rien ne part, rien ne se paie et rien ne se signe sans vous.",
+  "author": {
+    "name": "Philippe Lognoul",
+    "url": "https://manuel-ia.bysaro.com"
+  },
+  "homepage": "https://manuel-ia.bysaro.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "indépendant",
+    "freelance",
+    "factures",
+    "relances",
+    "contrat",
+    "français"
+  ]
+}
